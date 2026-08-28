@@ -9,7 +9,7 @@
 2. **Create a new project in Buddy** using your forked repository.
 
 3. **Add a Windows Agent** to the project and install it on your MSSQL server.
-
+dfdf
 4. **Copy the Agent Name** and create a project variable `AGENT_NAME` using this value **in lowercase**.
 
 5. **Create a directory** on the Windows server for database migration files  
